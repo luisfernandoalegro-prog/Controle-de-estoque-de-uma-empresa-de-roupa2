@@ -17,9 +17,13 @@
     <div class="container">
         <!-- Logótipo e Marca RoupaSenai -->
         <a class="navbar-brand fw-semibold d-flex align-items-center gap-2" th:href="@{/}">
-            <i class="bi bi-bag-fill text-warning"></i>
-            <span>RoupaSenai</span>
-        </a>
+    <img th:src="@{/images/logo.png}"
+     alt="Logo RoupaSenai"
+     width="34"
+     height="34"
+     class="rounded-circle object-fit-cover bg-white">
+    <span>RoupaSenai</span>
+</a>
         
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
             <span class="navbar-toggler-icon"></span>

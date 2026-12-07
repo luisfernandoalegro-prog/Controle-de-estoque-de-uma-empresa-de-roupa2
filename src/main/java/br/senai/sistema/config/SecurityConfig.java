@@ -22,7 +22,7 @@ public class SecurityConfig {
         if (ativa) {
             http.authorizeHttpRequests(auth -> auth
                     // Arquivos públicos e páginas que não exigem login
-                    .requestMatchers("/css/**", "/js/**", "/img/**", "/login", "/diagnostico").permitAll()
+                    .requestMatchers("/css/**", "/js/**", "/img/**", "/login", "/diagnostico", "/images/**" ).permitAll()
                     .requestMatchers(PathRequest.toH2Console()).permitAll()
 
                     // Rotas estritamente restritas ao perfil ADMIN (Produtos, Categorias e Usuários)
